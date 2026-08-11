@@ -1,0 +1,79 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: monospace;
+  color: seashell;
+}
+
+body{
+  min-height: 100vh;
+  background: radial-gradient(circle at top, #232225 0%, #111011 65%);
+}
+
+.card-list{
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 28px;
+  padding: 48px 20px;
+}
+
+.card{
+  background: linear-gradient(160deg, #fdeef1 0%, #f4c9d1 100%);
+  color: #2b2a2c;
+  border-radius: 20px;
+  padding: 36px 28px;
+  width: clamp(240px, 90vw, 300px);
+  text-align: center;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.35), 0 0 0 1px rgba(255, 255, 255, 0.08);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.45), 0 0 0 1px rgba(255, 255, 255, 0.12);
+}
+
+.card-avatar{
+  display: block;
+  width: 76px;
+  height: 76px;
+  margin: 0 auto 18px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #fff8f9;
+  box-shadow: 0 6px 14px rgba(198, 90, 114, 0.45);
+}
+
+.card-title{
+  font-size: 1.2rem;
+  line-height: 1.4;
+  margin-bottom: 6px;
+}
+
+.card-subtitle{
+  font-size: 0.75rem;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #b0546a;
+  margin-bottom: 16px;
+}
+
+.card-bio{
+  font-size: 0.9rem;
+  line-height: 1.6;
+  color: #55525a;
+}
+
+.Navbar{
+  background: #3472FF;
+  color: white;
+  padding: 20px;
+  text-align: center;
+  font-size: 1.3rem;
+  letter-spacing: 0.04em;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.35);
+}
